@@ -1,0 +1,107 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.6cm,top=1.4cm,bottom=1.4cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\definecolor{accent}{HTML}{1F5F8B}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\titleformat{\section}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.3em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\captionsetup{font=footnotesize,labelfont=bf,skip=3pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\repourl}{https://github.com/s-rahmaelhamouly-crypto/egypt-electricity-ember-vs-eehc}
+
+\begin{document}
+
+{\large\bfseries\color{accent} Egypt Electricity Generation: Ember Versus the National Utility Reports}\\[3pt]
+\textbf{Project summary.} Rahma Hesham El-Hamouly. Fiscal years 2018/19 to 2023/24. Data accessed 30 November 2026.
+
+\section{Question}
+Egypt's electricity generation is published by Ember as monthly data and by the Egyptian Electricity Holding Company (EEHC) in its annual reports. This project tests how closely the two sources agree, by fiscal year and by type of generation, and where they differ.
+
+\section{Summary}
+\begin{itemize}
+\item Total generation agrees within 0.5\% in every fiscal year.
+\item Hydro agrees to 0.0\% in three of the six years. It differs by 1.0\% in 2018/19, $-2.2$\% in 2019/20 and $-5.6$\% in 2021/22.
+\item Wind and solar is 6.7\% to 10.9\% higher in Ember in five of the six years. In 2019/20 it is 5.4\% lower.
+\item The one year where wind and solar is lower in Ember is the year that spans a documented change of source in Ember's Egypt series (January 2020). Ember's monthly solar value rises from 0.137 TWh in December 2019 to 0.403 TWh in January 2020.
+\item EEHC's 2023/24 report counts private BOOT plants inside ``Thermal'' and also lists them on a separate line. The components of that table add up to the total only when the BOOT line is left out. In the earlier reports, the components add up to the total with BOOT as a separate line.
+\end{itemize}
+
+\section{Data}
+\small
+\begin{tabularx}{\textwidth}{@{}L{4.2cm} L{4.6cm} Y@{}}
+\toprule
+\textbf{Source} & \textbf{What was used} & \textbf{Notes} \\
+\midrule
+Ember, Monthly Electricity Data & Egypt, monthly generation by source (TWh), July 2018 to June 2024 & CC-BY-4.0. Renewables from Egyptera until the end of 2019 and from NREA from 2020. Fossil from Egyptera until May 2023, then CAPMAS total minus NREA renewables (Ember methodology v1.6) \\
+EEHC Annual Report 2018/2019 & Summary table, FY 2018/19 & PDF page 13, text \\
+EEHC Annual Report 2020/2021 & Summary table, FY 2019/20 and 2020/21 & PDF page 13, text. Published as \texttt{REP2021-2022en.pdf} \\
+EEHC Annual Report 2021/2022 & Summary table, FY 2020/21 and 2021/22 & PDF page 183, scanned page without text \\
+EEHC Annual Report 2023/2024 & Summary table, FY 2022/23 and 2023/24 & PDF pages 6 and 11, text \\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+\section{Method}
+\begin{enumerate}
+\item The Ember monthly data for Egypt is summed over July to June, so that each total matches an EEHC fiscal year. Every fiscal year was checked to have all 12 months.
+\item The EEHC summary tables were transcribed with the report, the PDF page and the value as printed.
+\item Each value from a text page is checked by the script against the words on that page. The 14 values from the scanned report were read from the page image and checked by hand: the 2020/21 values are identical to the 2020/21 report, and the 2021/22 values reproduce the ``Variation~\%'' printed beside them.
+\item For every report and year, the components are checked to add up to the printed total.
+\item Four categories are compared: total generation, hydro, wind and solar (EEHC ``New and Renewable Energy''), and other (total minus hydro minus wind and solar), which is mostly fossil.
+\end{enumerate}
+
+\begin{center}
+\includegraphics[width=\textwidth]{../outputs/ember_vs_eehc.png}
+\captionof{figure}{(a) Total generation of Egypt in the EEHC annual reports and in Ember's monthly data summed over July to June. (b) Ember minus EEHC, in \% of the EEHC value.}
+\end{center}
+
+\section{Results}
+\small
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Fiscal year} & \textbf{Total} & \textbf{Hydro} & \textbf{Wind and solar} & \textbf{Other} \\
+\midrule
+2018/19 & 0.1 & 1.0 & 10.5 & $-0.2$ \\
+2019/20 & $-0.2$ & $-2.2$ & $-5.4$ & 0.2 \\
+2020/21 & $-0.1$ & 0.0 & 6.7 & $-0.5$ \\
+2021/22 & $-0.1$ & $-5.6$ & 9.6 & $-0.3$ \\
+2022/23 & 0.5 & 0.0 & 10.9 & $-0.1$ \\
+2023/24 & 0.3 & 0.0 & 8.0 & $-0.1$ \\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize Ember minus EEHC, in \% of the EEHC value.}
+\end{center}
+\normalsize
+
+\section{Open questions}
+\begin{itemize}
+\item The cause of the wind and solar gap was not found. EEHC's footnote (5) limits its ``New and Renewable Energy'' line to plants connected to the national unified grid. Whether Ember's NREA-based series includes generation outside that scope was not checked.
+\item The step in Ember's solar series in January 2020 falls on the date of its change of source. Whether the earlier Egyptera series left out some plants was not checked.
+\item The hydro differences in 2019/20 and 2021/22 were not explained. In the other years, the two hydro series agree almost exactly, which suggests a shared upstream source.
+\end{itemize}
+
+\section{Notes on the source files}
+The file \texttt{REP2021-2022en.pdf} holds the 2020/2021 report, not the 2021/2022 one. The 2019/2020 and 2021/2022 reports are scans without a text layer, and the file \texttt{REP2022-2023en.pdf} is the Arabic edition.
+
+\section{Code and data}
+The Python code, the transcribed EEHC values with their page numbers, and the results are available at:\\
+\url{\repourl}
+
+\end{document}
