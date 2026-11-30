@@ -1,0 +1,50 @@
+report_file,report_fy,page,source_type,fy,item,label_in_report,value_as_printed,gwh,in_sum
+2018-2019en.pdf,2018/19,13,text,2018/19,total,Total Power Generated,199843,199843,0
+2018-2019en.pdf,2018/19,13,text,2018/19,hydro,Hydro,13121,13121,1
+2018-2019en.pdf,2018/19,13,text,2018/19,thermal,Thermal (4),170440,170440,1
+2018-2019en.pdf,2018/19,13,text,2018/19,new_renewable,New and Renewable Energy (5),4543,4543,1
+2018-2019en.pdf,2018/19,13,text,2018/19,ipps,Energy Purchased from (IPPs),43,43,1
+2018-2019en.pdf,2018/19,13,text,2018/19,boot,Private Sector (BOOT),11554,11554,1
+2018-2019en.pdf,2018/19,13,text,2018/19,isolated,Power Generated from Isolated Plants,142,142,1
+REP2021-2022en.pdf,2020/21,13,text,2019/20,total,Total Power Generated (on country level),197’357,197357,0
+REP2021-2022en.pdf,2020/21,13,text,2019/20,hydro,Hydro,15’038,15038,1
+REP2021-2022en.pdf,2020/21,13,text,2019/20,thermal,Thermal (4),162’092,162092,1
+REP2021-2022en.pdf,2020/21,13,text,2019/20,new_renewable,New and Renewable Energy (5),8’663,8663,1
+REP2021-2022en.pdf,2020/21,13,text,2019/20,boot,Private Sector (BOOT),11’408,11408,1
+REP2021-2022en.pdf,2020/21,13,text,2019/20,isolated,Power Generated from Isolated Plants,136.4,136.4,1
+REP2021-2022en.pdf,2020/21,13,text,2019/20,ipps,Energy Purchased from (IPPs),19.5,19.5,1
+REP2021-2022en.pdf,2020/21,13,text,2020/21,total,Total Power Generated (on country level),204’794,204794,0
+REP2021-2022en.pdf,2020/21,13,text,2020/21,hydro,Hydro,14’769,14769,1
+REP2021-2022en.pdf,2020/21,13,text,2020/21,thermal,Thermal (4),168’478,168478,1
+REP2021-2022en.pdf,2020/21,13,text,2020/21,new_renewable,New and Renewable Energy (5),10’202,10202,1
+REP2021-2022en.pdf,2020/21,13,text,2020/21,boot,Private Sector (BOOT),11’188,11188,1
+REP2021-2022en.pdf,2020/21,13,text,2020/21,isolated,Power Generated from Isolated Plants,133,133,1
+REP2021-2022en.pdf,2020/21,13,text,2020/21,ipps,Energy Purchased from (IPPs),24,24,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,total,Total Power Generated (on country level),204794,204794,0
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,hydro,Hydro,14769,14769,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,thermal,Thermal (4),168478,168478,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,new_renewable,New and Renewable Energy (5),10202,10202,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,boot,Private Sector (BOOT),11188,11188,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,isolated,Power Generated from Isolated and Reserved Plants,133,133,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2020/21,ipps,Energy Purchased from (IPPs),24,24,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,total,Total Power Generated (on country level),214220,214220,0
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,hydro,Hydro,14646,14646,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,thermal,Thermal (4),179977,179977,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,new_renewable,New and Renewable Energy (5),10537,10537,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,boot,Private Sector (BOOT),8890,8890,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,isolated,Power Generated from Isolated and Reserved Plants,147,147,1
+REP2021-2022-AR-En.pdf,2021/22,183,scan,2021/22,ipps,Energy Purchased from (IPPs),23,23,1
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,total,Total Power Generated (on country level),216252,216252,0
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,hydro,Hydro,15458,15458,1
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,thermal,Thermal (4),189977.845,189977.845,1
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,new_renewable,New & Renewable Energy (5),10642,10642,1
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,boot,Private Sector (BOOT),5399,5399,0
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,isolated,Unconnected Plants and Reserves,163,163,1
+AnnualReport2024En.pdf,2023/24,6,text,2022/23,industrial,Industrial Companies’ Surplus,12,12,1
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,total,Total Power Generated (on country level),229284.23,229284.23,0
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,hydro,Hydro,15056.49,15056.49,1
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,thermal,Thermal (4),202401.11,202401.11,1
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,new_renewable,New & Renewable Energy (5),11630.628,11630.628,1
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,boot,Private Sector (BOOT),87.328,87.328,0
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,isolated,Unconnected Plants and Reserves,183,183,1
+AnnualReport2024En.pdf,2023/24,6,text,2023/24,industrial,Industrial Companies’ Surplus,13,13,1
