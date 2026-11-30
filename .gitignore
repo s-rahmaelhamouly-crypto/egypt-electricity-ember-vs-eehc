@@ -1,0 +1,7 @@
+data/raw/
+__pycache__/
+*.part
+report/*.aux
+report/*.log
+report/*.out
+report/build.log
